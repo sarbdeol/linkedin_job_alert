@@ -1,0 +1,29 @@
+{
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "search": {
+    "keywords": [
+    "Python Backend",
+    "Python Automation API",
+    "Python FastAPI Django",
+    "Python Integration ",
+    "python Zapier Make",
+    "AI python"
+],
+    "locations": ["Dubai", "Abu Dhabi"],
+    "check_interval_minutes": 12
+  },
+  "settings": {
+    "max_results_per_query": 25,
+    "request_delay_min": 3,
+    "request_delay_max": 8,
+    "google_delay_min": 10,
+    "google_delay_max": 20,
+    "database_path": "jobs.db",
+    "log_file": "job_alerts.log",
+    "enable_google_fallback": false,
+    "enable_linkedin_guest": true
+  }
+}
